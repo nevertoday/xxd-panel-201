@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 201｜Cream-toned Handcrafted Miniature: condenses a photo's subject and its spatial relationships into one small handcrafted 3D miniature — like a model made of papier-mâché, soft clay, wood, fabric or matte ceramic, with simple rounded forms and refined detail — displayed near the centre of wide whitespace like a quiet ornament. Lighting is soft and even, without strong highlights, heavy shadows or plastic shine. Colours stay within one warm neutral family (off-white, ivory, cream, oat, light camel, soft grey-brown) with only a hint of muted grey-green, misty blue, soft pink or pale terracotta. Any text is small, thin and gentle, like an exhibition label. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-201 or asks for a cream-toned, matte clay or handmade miniature diorama from a photo.",
-  "short_description": "奶油手作微缩立体：把照片主体做成一件奶油色系的手作微缩摆件，哑光材质，柔光，大片留白",
+  "short_description": "陶泥小底座·手作微缩造景·案头小摆件：把照片主体做成一件奶油色系的手作微缩摆件，哑光材质，柔光，大片留白",
   "zh-CN": {
-    "name": "奶油手作微缩立体",
+    "name": "陶泥小底座·手作微缩造景·案头小摆件",
+    "old_name": "奶油手作微缩立体",
+    "open": "一块巴掌大的陶泥底座，就能把整片山海或者街角托起来。旁边再印几行细字，看着就像展柜里配了标签的摆件。",
+    "points": [
+      {
+        "title": "黄大衣领着逛码头",
+        "text": "雨夜码头那张，穿亮黄大衣的人站在候船棚下，就在3号标牌右侧。四周大多是米白陶泥，右边停着亮灯的渡轮。你的视线会先落在黄大衣上，再顺着湿地面的反光滑向渡轮。",
+        "sample": "sample-06.png"
+      },
+      {
+        "title": "大海缩成一只陶盘",
+        "text": "细密的波纹线绕着鸟腿散开，外圈是粗粝的陶泥刻线，白鹭滩涂那张就这样给海滩换了身份。就凭这圈凸起的盘边，整片大海成了一只盛水的小陶盘。",
+        "sample": "sample-05.png"
+      }
+    ],
+    "trick": "摆件放在画面居中或者偏下的位置，别占太满。底色用米白和浅驼，再从原图里挑一两种低饱和的颜色留下来。空间够宽，底色也统一，小物件再细碎也不会乱。",
+    "trick_prompt": "手作哑光微缩模型，纸浆陶土质感，缩小置在底座上，四周留大片米白。暖中性同色系，少量取原图低饱和色，旁配细字展签。",
+    "when": "有明确场景、还带几样小物件的照片：海边咖啡车、雨夜码头、公交站，或者草地露营。",
     "tagline": "把照片主体做成一件奶油色系的手作微缩摆件，安静地放在大片留白里。",
     "look": "主体和它所在的空间被浓缩成一件小小的手作微缩立体装置，像纸浆、软陶、木作、织物或哑光陶土做的模型，造型简洁圆润，细节精炼。它居中或略偏地放在大片留白里，像一个安静的摆件，光线柔和均匀，没有强高光、厚阴影或塑料反光。颜色几乎都在米白、象牙、奶油、燕麦、浅驼和柔和灰褐之间，靠深浅区分层次，只加极少的灰绿、雾蓝、柔粉或浅陶土色。如果有字，是小而纤细、像展签或物件标签的文字。",
     "traits": ["手作微缩", "哑光材质", "奶油同色系", "柔和光线", "大片留白"],
