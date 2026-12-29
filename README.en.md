@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 201｜Cream-toned Handcrafted Miniature
+# XXD Panel 201｜Clay Base · Handcrafted Miniature Diorama · Desk Ornament
 
 **Turns a photo's subject into a small cream-toned handmade miniature, set quietly in wide whitespace.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A palm-sized clay base can hold a whole view of mountains and sea, or a street corner. Add a few fine lines of text beside it, and it looks like an ornament with a gallery label.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="A yellow coat leads the way"><br><strong>A yellow coat leads the way</strong><br>In the rainy-night harbour scene, a person in a bright yellow coat stands beneath the ferry shelter, just to the right of the sign marked 3. Most of the scene is warm ivory clay, with a lit ferry docked on the right. Your eye lands on the yellow coat first, then follows the reflections on the wet ground towards the ferry.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="The sea becomes a clay dish"><br><strong>The sea becomes a clay dish</strong><br>Fine ripple lines spread around the egret's legs, ringed by rough, carved clay marks. That is how the egret-on-the-tidal-flat scene gives the beach a new identity. With that raised rim, the whole sea becomes a small clay dish of water.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Place the ornament in the centre or low in the frame, and leave it room to breathe. Use ivory and pale camel for the background, then keep one or two muted colours from the original image. The generous space and unified background keep even the tiniest details from feeling cluttered.
+
+Copy this line:
+
+> Handcrafted matte miniature model with a paper-clay texture, scaled down on a base, surrounded by generous ivory negative space. Warm neutral palette, with a few muted colours from the original image; a fine gallery label beside it.
+
+**When to use it:** Photos with a clear setting and a few small objects, such as a seaside coffee van, a rainy-night pier, a bus stop, or a campsite in a meadow.
+
+**Formerly:** Cream-toned Handcrafted Miniature<br>**Keywords:** Handmade miniature · Matte materials · Cream tone-on-tone · Soft light · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 201 prompt.
 
-- **What it looks like:** The subject and the space around it are condensed into one small handcrafted 3D miniature, like a model made of papier-mâché, soft clay, wood, fabric or matte ceramic, with simple, rounded forms and refined detail. It sits at or near the centre of wide whitespace like a quiet ornament, under soft, even light with no strong highlights, heavy shadows or plastic shine. Colours stay almost entirely within off-white, ivory, cream, oat, light camel and soft grey-brown, layered by lightness, with only a hint of grey-green, misty blue, soft pink or pale terracotta. Any text is small and thin, like an exhibition label or an object tag.
-- **Keywords:** Handmade miniature · Matte materials · Cream tone-on-tone · Soft light · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
